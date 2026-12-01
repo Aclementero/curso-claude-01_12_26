@@ -1,0 +1,9 @@
+node_modules
+
+# Generado por herramientas (no versionar)
+.DS_Store
+**/.angular/
+**/dist/
+packages/web-admin/test-results/
+packages/api/resttek.db
+*.db
